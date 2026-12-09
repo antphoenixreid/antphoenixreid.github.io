@@ -1,30 +1,25 @@
 ---
 layout: post
-title: Write It Down - Goals (Career, Academia, and Giving Back)
+title: Write It Down - Why "Write It Down" and Reflecting on Goals (Career, Academia, and Giving Back)
 date: 2026-12-09 19:08:16
 published: false
-description: reflecting on what i want out of my pursuit, education, and goals
+description: explaining the origin of the core title of the blog and reflecting on what i want out of my pursuit, education, and goals
 ---
 
 ## Introduction
 
-Well, I am almost done 
+Well, I am almost done my first semester of my PhD, and, yo, the difficulty spike was akin to facing Whitney (Pokémon Gold & Silver) as a child for the first time. Advanced DSP was manageable and exciting, but Random Processes?! Yeah, I'm still questioning if I want to call myself a math masochist after that (didn't know you could combine Probability, Discrete Math, Linear Algebra, and Calculus like that)...also doesn't help that the second half of DSP is essentially applied Random Processes. But I'm still excited, and, regardless of end performance, as I learned a lot and do feel more driven to pursue PhD (maybe I am still a glutton for punishment, but, I guess I wouldn't have pursued a PhD if I wasn't).
 
-## What: My Research Interest
 
-My research interest is to explore the following core research question: "How do we mathematically represent uncertain, multimodal, time-varying information so intelligent systems can make reliable classification, estimation, and decision-making?". 
 
-## Why: What Drives My Research Interest
+## So, Why "Write it Down"
 
-To explain myself further, I noticed that most research have gravitated towards using AI as this duct tape solution for almost everything. In relation to data fusion, it seems as if AI has been pushing away data fusion solution. The best example I could use is seeing the research of self-driving cars. It seems most focus on expanding just Computer Vision and Neural Networks, and training for the things expected, like pedestrians and signs. But, most end up ignoring prominent sensors like LIDAR in favor of more cameras for the 360 vision. This, in turn, leads to losing data from things that could effect the camera, like the weather.
+## Reflecting on Goals
 
-The point is, I would like to explore non-AI solutions through data fusion that can enhance the solutions of intelligent systems when AI fails. And, look, I am not hating on AI, I have been an AI-advocate since college, and was fighting for more research into AI before the booming interest in AI happened around 2020. I'm just annoyed at how AI has been overingly abused, so I am choosing to focus on non-AI solutions while building up the field of data fusion. 
+### Academia
 
-In addition, I chose to focus on mathematical models for two reason:
+### Career
 
-- I'm a (self-proclaimed) math masochist
-- (More serious reason) I want my research to be agnostic to any application of data fusion
+### Giving Back
 
-To expand on that second point, yes, I work in Defense. But data fusion is not limited to Defense. It has applications in biomechanics, robotics, finances, etc. I, myself, would like to personally explore applying data fusion to audio/music information retrieval, the application that got me into engineering in the first place. For me, making my research more agnostic allows me to stay viable to apply my skillsets anywhere I want to. By focusing on math, I would be strengthening how to translate the math models for any application I'd like to, while not being locked into one application. Admittedly, I am also inspired by the show Numb3rs, where the math professor applied math to solving crimes. As a kid, I always wanted to do something similar, but for any field I liked, such as music or robotics/autonomous systems.
-
-So yeah, that's my story. I will continue to post when I feel like as I go through the program. Peace!
+Peace!

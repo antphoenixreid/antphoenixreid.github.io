@@ -12,7 +12,15 @@ Well, I am almost done my first semester of my PhD, and, yo, the difficulty spik
 
 
 
-## So, Why "Write it Down"
+## So, Why "Write It Down"?
+
+The name of this blog goes back to a conversation I had in college with Dr. Stephen Cox at Drexel University, who served as the advisor for our NSBE (National Society of Black Engineers) chapter. 
+
+During one of our discussions, he was dropping genuine wisdom—sharing his own life experiences and giving me practical advice on navigating academia and building a career after graduation. I was nodding along, taking it all in, and assuring him that I understood. Then he paused and called me out directly: *"I noticed that even though you say you get what I'm saying, you haven't written down a single takeaway."*
+
+That stuck with me. He went on to explain why writing things down matters—not just as a way to remember facts, but as a way to force your brain to process, reflect, and actually solidify what you're learning so you can act on it later. Hearing something and nodding along gives you the *illusion* of retention; putting pen to paper (or fingers to keyboard) forces you to own it.
+
+Starting a PhD while balancing everything else in life has made that lesson hit harder than ever. I initially started doing a similar blog when Facebook still had a Notes section. So, in a way, this blog is a continuation of taking Dr. Cox's advice seriously, by creating a space to document what I'm learning, reflect on the wins and the stumbles, and make sure the takeaways actually stick.
 
 ## Reflecting on Goals
 
